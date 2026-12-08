@@ -1,25 +1,49 @@
 import { Box, HStack, IconButton } from '@chakra-ui/react';
-import { LuPlay } from 'react-icons/lu';
+import { LuPlay, LuPause } from 'react-icons/lu';
 import { useAudioPlayer } from './AudioContext';
+import { motion } from 'motion/react';
+
+const MotionButton = motion.create(IconButton);
 
 export default function AudioPlayer() {
-    const {toggle} = useAudioPlayer()
+    // const gold = '#D4AF62';
+    // const champagne = '#E6C88F';
+    const { toggle, isPlaying } = useAudioPlayer();
+
     return (
         <Box
-            position={'absolute'}
+            position={'fixed'}
             top={0}
             left={0}
             padding={4}
             zIndex={10}
         >
-            <HStack
-                width={'full'}
-                // bgColor={'whiteAlpha.300'}
-                // blur={'sm'}
-            >
-                <IconButton   rounded={'full'} onClick={toggle} >
-                    <LuPlay />
-                </IconButton>
+            <HStack width={'full'}>
+                <MotionButton
+                    rounded={'full'}
+                    onClick={toggle}
+                    size={'xl'}
+                    bg='rgba(80, 8, 18, 0.35)'
+                    backdropFilter='blur(3px)'
+                    whileHover={{
+                        scale: 1.08,
+                        transition: {
+                            duration: 0.5,
+                            type: 'spring',
+                            stiffness: 150,
+                        },
+                    }}
+                    whileTap={{
+                        scale: 0.9,
+                        transition: {
+                            duration: 0.2,
+                            type: 'spring',
+                            stiffness: 150,
+                        },
+                    }}
+                >
+                    {!isPlaying ? <LuPlay /> : <LuPause />}
+                </MotionButton>
             </HStack>
         </Box>
     );

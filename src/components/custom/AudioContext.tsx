@@ -18,7 +18,7 @@ export const AudioProvider = ({children}: PropsWithChildren) => {
     const [isPlaying, setIsPlaying] = useState(false);
 
     useEffect(() => {
-        const audio = new Audio('/Flower In A Hurricane.mp3');
+        const audio = new Audio('/not-today.mp3');
         audio.loop = true;
         audioRef.current = audio;
 

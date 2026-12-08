@@ -1,6 +1,9 @@
-
-import { Box, Center, Grid, Stack, Text } from '@chakra-ui/react';
+import { Box, Button,  Grid, Icon, Stack, Text } from '@chakra-ui/react';
 import { motion } from 'motion/react';
+import { HiMapPin } from 'react-icons/hi2';
+// import { LuMapPin, LuTimer } from 'react-icons/lu';
+// import { RiTimeFill } from 'react-icons/ri';
+import { WiTime7 } from 'react-icons/wi';
 
 const MotionBox = motion.create(Box);
 
@@ -34,61 +37,86 @@ export default function Where() {
             bg={gold}
             padding={{ base: 6, md: 10 }}
             gap={10}
-            position="relative"
-            overflow="hidden"
-            align="center"
+            position='relative'
+            overflow='hidden'
+            align='center'
         >
             {/* Background ornaments */}
             <Text
-                position="absolute"
-                top="-30px"
-                right="-20px"
-                fontSize="180px"
-                color="rgba(148,25,40,0.08)"
-                pointerEvents="none"
+                position='absolute'
+                top='-30px'
+                right='-20px'
+                fontSize='180px'
+                color='rgba(148,25,40,0.08)'
+                pointerEvents='none'
             >
                 ❦
             </Text>
 
             <Text
-                position="absolute"
-                bottom="-50px"
-                left="-20px"
-                fontSize="180px"
-                color="rgba(148,25,40,0.08)"
-                pointerEvents="none"
+                position='absolute'
+                bottom='-50px'
+                left='-20px'
+                fontSize='180px'
+                color='rgba(148,25,40,0.08)'
+                pointerEvents='none'
             >
                 ❦
             </Text>
 
             {/* Section heading */}
-            <Stack align="center" gap={3} zIndex={1}>
-                <Text color={wine} fontSize="3xl">
+            <Stack
+                align='center'
+                gap={3}
+                zIndex={1}
+            >
+                {/* <Text
+                    color={wine}
+                    fontSize='3xl'
+                >
                     ⌖
-                </Text>
+                </Text> */}
+                <Icon
+                    color={wine}
+                    size={'xl'}
+                >
+                    <HiMapPin />
+                </Icon>
 
                 <Text
-                    fontFamily="Cookie"
+                    fontFamily='Cookie'
                     fontSize={{ base: '5xl', md: '6xl' }}
                     color={wine}
                 >
                     ¿Dónde?
                 </Text>
 
-                <Stack direction="row" align="center" gap={3}>
-                    <Box width="50px" height="1px" bg={wine} />
+                <Stack
+                    direction='row'
+                    align='center'
+                    gap={3}
+                >
+                    <Box
+                        width='50px'
+                        height='1px'
+                        bg={wine}
+                    />
                     <Text color={wine}>✧</Text>
-                    <Box width="50px" height="1px" bg={wine} />
+                    <Box
+                        width='50px'
+                        height='1px'
+                        bg={wine}
+                    />
                 </Stack>
 
                 <Text
-                    fontFamily="Lora"
+                    fontFamily='Lora'
                     color={darkWine}
-                    fontSize="sm"
-                    letterSpacing="0.15em"
-                    textAlign="center"
+                    fontSize='sm'
+                    letterSpacing='0.15em'
+                    textAlign='center'
                 >
-                    ACOMPAÑANOS EN ESTE DÍA ESPECIAL
+                    ACOMPÁÑAME EN ESTE DÍA ESPECIAL
                 </Text>
             </Stack>
 
@@ -99,8 +127,8 @@ export default function Where() {
                     md: '1fr 1fr',
                 }}
                 gap={6}
-                width="full"
-                maxW="1100px"
+                width='full'
+                maxW='1100px'
                 zIndex={1}
             >
                 {locations.map((location, index) => (
@@ -115,99 +143,125 @@ export default function Where() {
                         }}
                     >
                         <Stack
-                            height="full"
-                            border="1px solid"
+                            height='full'
+                            border='1px solid'
                             borderColor={gold}
-                            rounded="xl"
+                            rounded='2xl'
                             padding={5}
                             gap={5}
-                            bg={wine}
-                            position="relative"
-                            align="center"
-                            boxShadow="0 8px 25px rgba(80,8,18,0.15)"
+                            bg={`${wine}`}
+                            shadow={'md'}
+                            // backdropBlur={'sm'}
+                            position='relative'
+                            align='center'
+                            boxShadow='0 8px 25px rgba(80,8,18,0.15)'
                         >
                             {/* Card ornament */}
-                            <Text color={gold} fontSize="2xl">
+                            <Text
+                                color={gold}
+                                fontSize='2xl'
+                            >
                                 {location.symbol}
                             </Text>
 
                             {/* Location information */}
-                            <Stack align="center" gap={2}>
+                            <Stack
+                                align='center'
+                                gap={2}
+                            >
                                 <Text
-                                    fontFamily="Lora"
+                                    fontFamily='Lora'
                                     color={gold}
-                                    fontSize="xs"
-                                    letterSpacing="0.2em"
-                                    textTransform="uppercase"
+                                    fontSize='xs'
+                                    letterSpacing='0.2em'
+                                    textTransform='uppercase'
                                 >
                                     {location.type}
                                 </Text>
 
                                 <Text
-                                    fontFamily="Lora"
+                                    fontFamily='Lora'
                                     color={champagne}
-                                    fontSize="2xl"
+                                    fontSize='2xl'
                                 >
                                     {location.title}
                                 </Text>
 
-                                <Box width="40px" height="1px" bg={gold} />
+                                <Box
+                                    width='40px'
+                                    height='1px'
+                                    bg={gold}
+                                />
 
                                 <Text
-                                    fontFamily="Lora"
+                                    fontFamily='Lora'
                                     color={champagne}
-                                    fontSize="lg"
-                                    textAlign="center"
+                                    fontSize='lg'
+                                    textAlign='center'
                                 >
                                     {location.name}
                                 </Text>
 
-                                <Center
-                                    border="1px solid"
+                                {/* <Center
+                                    border='1px solid'
                                     borderColor={`${gold}90`}
                                     bg={darkWine}
-                                    rounded="full"
+                                    rounded='full'
                                     paddingX={4}
                                     paddingY={2}
                                     mt={2}
                                 >
                                     <Text
-                                        fontFamily="Lora"
+                                        fontFamily='Lora'
                                         color={gold}
-                                        fontSize="sm"
-                                        letterSpacing="0.08em"
+                                        fontSize='sm'
+                                        letterSpacing='0.08em'
                                     >
                                         ◷ {location.time}
                                     </Text>
-                                </Center>
+                                </Center> */}
+
+                                <Button
+                                    variant={'outline'}
+                                    color={gold}
+                                    borderColor={`${gold}90`}
+                                    rounded={'xl'}
+                                    bgColor={darkWine}
+                                >
+                                    <WiTime7 /> {location.time}
+                                </Button>
                             </Stack>
 
                             {/* Map */}
                             <Box
-                                width="full"
+                                width='full'
                                 height={{ base: '240px', md: '280px' }}
-                                border="1px solid"
+                                border='1px solid'
                                 borderColor={gold}
-                                rounded="lg"
+                                rounded='xl'
                                 padding={1}
-                                overflow="hidden"
-                                bg={champagne}
+                                overflow='hidden'
+                                // bg={champagne}
+                                // blur={'sm'}
                             >
                                 <iframe
                                     src={location.map}
-                                    width="100%"
-                                    height="100%"
+                                    width='100%'
+                                    height='100%'
                                     style={{
                                         border: 0,
-                                        borderRadius: '6px',
+                                        borderRadius: '8px',
                                     }}
-                                    loading="lazy"
+                                    loading='lazy'
                                     title={`Ubicación: ${location.name}`}
                                 />
                             </Box>
 
                             {/* Bottom ornament */}
-                            <Text color={gold} fontSize="xl">
+                            <Text
+                                color={gold}
+                                fontSize='xl'
+                            >
                                 ✦
                             </Text>
                         </Stack>
@@ -216,20 +270,42 @@ export default function Where() {
             </Grid>
 
             {/* Footer */}
-            <Stack align="center" gap={1} zIndex={1}>
+            <Stack
+                align='center'
+                gap={1}
+                zIndex={1}
+            >
                 <Text
-                    fontFamily="Cookie"
-                    fontSize="2xl"
+                    fontFamily='Cookie'
+                    fontSize='2xl'
                     color={wine}
-                    textAlign="center"
+                    textAlign='center'
                 >
                     Será un placer compartir este momento contigo
                 </Text>
 
-                <Text color={wine} fontSize="xl">
+                <Text
+                    color={wine}
+                    fontSize='xl'
+                >
                     ༺ ✧ ༻
                 </Text>
             </Stack>
+
+            <motion.img
+                src='https://res.cloudinary.com/dzlkrqtzo/image/upload/v1796660078/XV/Sesio%CC%81n_20_tnxz8r.jpg'
+                style={{
+                    width: '100%',
+                    maxWidth: '500px',
+                    height: '50dvh',
+                    objectFit: 'cover',
+                    objectPosition: 'center',
+                    position: 'relative',
+                    borderRadius: '16px',
+                    border: '1px solid',
+                    borderColor:wine
+                }}
+            />
         </Stack>
     );
 }

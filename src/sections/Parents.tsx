@@ -1,4 +1,4 @@
-import ScrollImage from '@/components/custom/ScrollImage';
+// import ScrollImage from '@/components/custom/ScrollImage';
 import { Box, Center, Grid, Stack, Text } from '@chakra-ui/react';
 import { motion } from 'motion/react';
 
@@ -37,7 +37,7 @@ export default function Parents() {
                     top='-35px'
                     left='-15px'
                     fontSize='150px'
-                    color={`${gold}10`}
+                    color={`${gold}25`}
                     pointerEvents='none'
                 >
                     ❦
@@ -48,7 +48,7 @@ export default function Parents() {
                     bottom='-50px'
                     right='-15px'
                     fontSize='180px'
-                    color={`${gold}10`}
+                    color={`${gold}25`}
                     pointerEvents='none'
                 >
                     ❦
@@ -70,9 +70,11 @@ export default function Parents() {
                             padding={6}
                             border='1px solid'
                             borderColor={`${gold}75`}
-                            rounded='xl'
+                            rounded='2xl'
                             position='relative'
                             bg='rgba(80, 8, 18, 0.2)'
+                            backdropBlur={'sm'}
+                            shadow={'md'}
                         >
                             {/* Corner ornaments */}
                             <Text
@@ -80,7 +82,7 @@ export default function Parents() {
                                 top={2}
                                 left={3}
                                 color={gold}
-                                fontSize='xl'
+                                fontSize='3xl'
                             >
                                 ❧
                             </Text>
@@ -90,7 +92,7 @@ export default function Parents() {
                                 top={2}
                                 right={3}
                                 color={gold}
-                                fontSize='xl'
+                                fontSize='3xl'
                                 transform='scaleX(-1)'
                             >
                                 ❧
@@ -103,7 +105,7 @@ export default function Parents() {
                             >
                                 {/* Symbol */}
                                 <Text
-                                    fontSize='3xl'
+                                    fontSize='4xl'
                                     color={gold}
                                     lineHeight='1'
                                 >
@@ -134,7 +136,7 @@ export default function Parents() {
                                     />
                                     <Text
                                         color={gold}
-                                        fontSize='sm'
+                                        fontSize='xl'
                                     >
                                         ✧
                                     </Text>
@@ -164,7 +166,7 @@ export default function Parents() {
 
                                 <Text
                                     color={gold}
-                                    fontSize='lg'
+                                    fontSize='2xl'
                                 >
                                     ✦
                                 </Text>
@@ -173,19 +175,19 @@ export default function Parents() {
                     </MotionBox>
                 ))}
             </Grid>
-            {/* <motion.img
-                src='https://res.cloudinary.com/dzlkrqtzo/image/upload/v1796660081/XV/Sesio%CC%81n_12_pav6r3.jpg'
+            <motion.img
+                src='https://res.cloudinary.com/dzlkrqtzo/image/upload/v1796660081/XV/Sesio%CC%81n_14_lazyvg.jpg'
                 style={{
                     width: '100%',
-                    height: '50dvh',
+                    height: '70dvh',
                     objectFit: 'cover',
                     objectPosition: 'center',
                     position: 'relative'
                 }}
-           /> */}
-            <ScrollImage src='https://res.cloudinary.com/dzlkrqtzo/image/upload/v1796660081/XV/Sesio%CC%81n_12_pav6r3.jpg'>
+           />
+            {/* <ScrollImage src='https://res.cloudinary.com/dzlkrqtzo/image/upload/v1796660081/XV/Sesio%CC%81n_12_pav6r3.jpg'>
 
-            </ScrollImage>
+            </ScrollImage> */}
         </div>
     );
 }

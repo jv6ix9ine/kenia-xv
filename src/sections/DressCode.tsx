@@ -23,7 +23,7 @@ export default function DressCode() {
                 top="-30px"
                 left="-20px"
                 fontSize="160px"
-                color={`${gold}10`}
+                color={`${gold}25`}
                 pointerEvents="none"
             >
                 ❦
@@ -34,7 +34,7 @@ export default function DressCode() {
                 bottom="-40px"
                 right="-20px"
                 fontSize="160px"
-                color={`${gold}10`}
+                color={`${gold}25`}
                 pointerEvents="none"
             >
                 ❦
@@ -77,7 +77,7 @@ export default function DressCode() {
                     height={{ base: '300px', sm: '400px', md: '480px' }}
                     border="1px solid"
                     borderColor={gold}
-                    rounded="xl"
+                    rounded="2xl"
                     padding={2}
                     overflow="hidden"
                     boxShadow={`0 0 25px ${gold}20`}
@@ -85,12 +85,12 @@ export default function DressCode() {
                     <Box
                         width="full"
                         height="full"
-                        rounded="lg"
+                        rounded="xl"
                         overflow="hidden"
                         position="relative"
                     >
                         <motion.img
-                            src="https://res.cloudinary.com/dzlkrqtzo/image/upload/v1796747921/XV/Luxurious_Burgundy_Garden_Portrait_hhnzje.png"
+                            src="https://images.unsplash.com/photo-1719452420088-356ab71394dc?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
                             alt="Inspiración de vestimenta formal"
                             style={{
                                 width: '100%',

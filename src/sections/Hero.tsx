@@ -7,14 +7,14 @@ const MotionBox = motion.create(Box);
 
 export default function Hero() {
     const gold = '#D4AF62';
-    const champagne = '#F4E2B0';
+    const champagne = '#E6C88F';
 
     return (
         <Box
             bg={`
                 linear-gradient(
-                    rgba(35, 5, 10, 0.40),
-                    rgba(35, 5, 10, 0.50)
+                    rgba(35, 5, 10, 0.15),
+                    rgba(35, 5, 10, 0.25)
                 ),
                 url("https://res.cloudinary.com/dzlkrqtzo/image/upload/v1796660264/XV/Sesio%CC%81n_24_cd0tgz.jpg")
             `}
@@ -101,9 +101,9 @@ export default function Hero() {
                             textAlign="center"
                             color={champagne}
                             fontFamily="Cookie"
-                            textShadow="0 3px 15px rgba(0,0,0,0.4)"
+                            textShadow="0 4px 15px rgba(0,0,0,0.5)"
                         >
-                            Sé parte de esta celebración
+                            Sé parte de mí celebración
                         </Text>
                     </MotionBox>
 
@@ -131,6 +131,7 @@ export default function Hero() {
                             color={champagne}
                             letterSpacing="0.12em"
                             textTransform="uppercase"
+                            textShadow={'xs'}
                         >
                             Un día especial se acerca...
                         </Text>
@@ -139,9 +140,9 @@ export default function Hero() {
                         <Box
                             // border="1px solid"
                             // borderColor={`${gold}90`}
-                            bg="rgba(80, 8, 18, 0.45)"
+                            bg="rgba(80, 8, 18, 0.35)"
                             backdropFilter="blur(8px)"
-                            rounded="xl"
+                            rounded="2xl"
                             padding={{ base: 4, md: 6 }}
                             // width="full"
                             // maxW="550px"
