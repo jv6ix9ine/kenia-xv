@@ -98,7 +98,7 @@ export default function GridImages() {
                 <Text
                     fontFamily='Lora'
                     color={wine}
-                    fontSize='lg'
+                    fontSize='sm'
                     letterSpacing='0.2em'
                 >
                     KENIA · MIS XV AÑOS

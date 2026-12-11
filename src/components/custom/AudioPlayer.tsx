@@ -6,7 +6,7 @@ import { motion } from 'motion/react';
 const MotionButton = motion.create(IconButton);
 
 export default function AudioPlayer() {
-    // const gold = '#D4AF62';
+    const gold = '#D4AF62';
     // const champagne = '#E6C88F';
     const { toggle, isPlaying } = useAudioPlayer();
 
@@ -22,6 +22,7 @@ export default function AudioPlayer() {
                 <MotionButton
                     rounded={'full'}
                     onClick={toggle}
+                    color={gold}
                     size={'xl'}
                     bg='rgba(80, 8, 18, 0.35)'
                     backdropFilter='blur(3px)'

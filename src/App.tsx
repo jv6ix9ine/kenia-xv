@@ -7,6 +7,7 @@ import Parents from './sections/Parents';
 import Where from './sections/Where';
 import DressCode from './sections/DressCode';
 import GridImages from './sections/GridImages';
+import RSVP from './sections/AssistanceForm';
 
 function App() {
     return (
@@ -21,6 +22,15 @@ function App() {
             <Where />
             <DressCode />
             <GridImages />
+            {/* <Box width={'full'}
+            height={'200dvh'}>
+                            <iframe src="http://localhost:5174/e/Z4bjcBqNCS00NctPojVqng"
+                width={'100%'}
+                height={'100%'}
+            >
+            </iframe>
+            </Box> */}
+            <RSVP></RSVP>
         </Box>
     );
 }
